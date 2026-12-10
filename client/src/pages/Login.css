@@ -1,0 +1,14 @@
+.lg-wrap { min-height:100vh; display:grid; place-items:center; padding:20px; font-family:"Outfit","Segoe UI",system-ui,sans-serif;
+  background:radial-gradient(900px 400px at 85% -10%, rgba(245,139,39,.16), transparent 60%), radial-gradient(800px 500px at -10% 110%, rgba(1,118,214,.12), transparent 60%), #fbf3e8; }
+.lg-card { width:min(430px,100%); background:#fff; border:1px solid #e3e7ee; border-radius:26px; padding:34px 32px; display:grid; gap:16px; box-shadow:0 24px 60px rgba(20,55,93,.14); }
+.lg-card h1 { margin:0; font-size:1.8rem; color:#14375d; letter-spacing:-.4px; }
+.lg-card h1 b { color:#f58b27; }
+.lg-sub { margin:0; color:#667085; }
+.lg-card label { display:grid; gap:6px; font-weight:600; font-size:.92rem; color:#14253d; }
+.lg-card input { padding:12px 14px; border:1px solid #e3e7ee; border-radius:14px; background:#f9fafc; transition:border-color .15s, box-shadow .15s; }
+.lg-card input:focus { outline:0; border-color:#f58b27; background:#fff; box-shadow:0 0 0 4px rgba(245,139,39,.16); }
+.lg-card button[type="submit"] { background:#f58b27; color:#fff; border:0; border-radius:14px; padding:13px; font-weight:600; cursor:pointer; box-shadow:0 10px 22px rgba(245,139,39,.3); transition:transform .15s, background .15s; }
+.lg-card button[type="submit"]:hover:not(:disabled) { background:#e07a17; transform:translateY(-1px); }
+.lg-card button:disabled { opacity:.6; cursor:not-allowed; }
+.lg-error { margin:0; padding:10px 14px; border-radius:12px; background:#fbeae6; color:#7a2a1d; }
+.lg-link { background:none; border:0; color:#0176d6; text-decoration:underline; cursor:pointer; justify-self:start; padding:0; }

@@ -1,0 +1,23 @@
+/* Extra styles on top of UserManagement.css + ListingApproval.css */
+.ads-head { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap; }
+.um-page .ads-new { background:var(--teal); color:#fff; border-color:var(--teal); font-weight:600; padding:9px 16px; }
+.um-page .ads-new:hover:not(:disabled) { background:#0f2c4c; }
+
+.ads-thumb { width:120px; height:56px; object-fit:cover; border-radius:6px; border:1px solid var(--line); display:block; background:#eef1f6; }
+.ads-state { padding:2px 10px; border-radius:20px; font-size:.82rem; font-weight:600; }
+.ads-state.st-live { background:#e1f0e4; color:#24663a; }
+.ads-state.st-scheduled { background:#dbe7f3; color:#1f4f82; }
+.ads-state.st-paused { background:#e6e8e7; color:#505754; }
+.ads-state.st-expired { background:#f7dcd6; color:var(--red); }
+
+.ads-modal { width:min(560px,100%); max-height:92vh; overflow-y:auto; }
+.ads-row { display:grid; grid-template-columns:1fr 1fr; gap:12px; align-items:start; }
+.ads-hint { font-weight:400; font-size:.82rem; }
+.ads-file { display:grid; gap:8px; }
+.ads-file-label { font-weight:600; font-size:.92rem; }
+.ads-preview { width:100%; max-height:170px; object-fit:contain; border:1px solid var(--line); border-radius:6px; background:#eef1f6; }
+.ads-file input[type="file"] { font:inherit; }
+.ads-check { display:flex !important; align-items:center; gap:8px; font-weight:500 !important; padding-top:26px; }
+.ads-check input { width:auto; }
+
+@media (max-width:520px) { .ads-row { grid-template-columns:1fr; } .ads-check { padding-top:0; } .ads-thumb { width:150px; max-width:100%; height:auto; max-height:70px; } }

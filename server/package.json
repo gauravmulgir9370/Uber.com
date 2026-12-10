@@ -1,0 +1,40 @@
+{
+  "name": "nagpurdial-admin-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NagpurDial.com - Admin Panel API (modules 25 to 34)",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "predev": "node scripts/setup.js",
+    "dev": "node --watch server.js",
+    "prestart": "node scripts/setup.js",
+    "start": "node server.js",
+    "start:prod": "cross-env NODE_ENV=production node server.js",
+    "seed": "node scripts/seed.js",
+    "seed:reset": "node scripts/seed.js --reset",
+    "seed:analytics": "node scripts/seed-analytics.js",
+    "create-admin": "node scripts/create-admin.js",
+    "test": "node scripts/smoke-test.js",
+    "test:public": "node scripts/public-test.js",
+    "test:all": "node scripts/smoke-test.js && node scripts/public-test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.0",
+    "multer": "^1.4.5-lts.1",
+    "cross-env": "^7.0.3"
+  },
+  "optionalDependencies": {
+    "mongodb-memory-server": "^11.4.0"
+  }
+}

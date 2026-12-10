@@ -1,0 +1,54 @@
+.al-shell { --ink:#14253d; --muted:#667085; --line:#e3e7ee; --navy:#14375d; --navy-dark:#0f2c4c; --orange:#f58b27; --blue:#0176d6; --bg:#fbf3e8;
+  min-height:100vh; display:grid; grid-template-columns:260px 1fr; grid-template-rows:72px 1fr; grid-template-areas:"top top" "side main"; background:var(--bg); color:var(--ink); font-family:"Outfit","Segoe UI",system-ui,sans-serif; }
+
+/* top bar - white like the public site */
+.al-top { grid-area:top; display:flex; align-items:center; gap:12px; padding:0 28px; background:#fff; color:var(--ink); position:sticky; top:0; z-index:30; box-shadow:0 1px 0 var(--line), 0 6px 20px rgba(20,55,93,.05); }
+.al-logo { width:42px; height:42px; border-radius:13px; background:var(--navy-dark); display:grid; place-items:center; box-shadow:0 4px 10px rgba(20,55,93,.3); flex:none; }
+.al-brand { display:grid; line-height:1.1; }
+.al-brand-name { font-size:1.45rem; font-weight:700; color:var(--navy); letter-spacing:-.3px; display:flex; align-items:baseline; gap:2px; }
+.al-brand-name b { color:var(--navy); }
+.al-brand-name small { font-size:.72rem; font-weight:500; color:#2aa87a; }
+.al-brand-name em { font-style:normal; margin-left:10px; align-self:center; background:#fff3e6; color:var(--orange); border:1px solid #fbd6ac; font-size:.72rem; font-weight:600; padding:3px 10px; border-radius:999px; letter-spacing:.3px; text-transform:uppercase; }
+.al-tag { font-size:.68rem; color:var(--muted); margin-top:3px; }
+.al-user { margin-left:auto; display:flex; align-items:center; gap:12px; }
+.al-avatar { width:38px; height:38px; border-radius:50%; background:var(--orange); color:#fff; display:grid; place-items:center; font-weight:700; }
+.al-name { font-size:.95rem; font-weight:500; color:var(--ink); }
+.al-top button { background:var(--blue); color:#fff; border:0; border-radius:12px; padding:10px 20px; font-weight:600; cursor:pointer; transition:filter .15s, transform .15s; }
+.al-top button:hover { filter:brightness(1.08); transform:translateY(-1px); }
+.al-top button:focus-visible, .al-side a:focus-visible { outline:3px solid var(--orange); outline-offset:2px; }
+
+.al-top .al-burger { display:none; flex-direction:column; justify-content:center; gap:4px; width:42px; height:40px; padding:0 10px; background:#eef1f6; border-radius:12px; }
+.al-burger span { display:block; height:2px; background:var(--navy); border-radius:2px; }
+
+/* sidebar - white panel with rounded pill links */
+.al-side { grid-area:side; background:#fff; border-right:1px solid var(--line); padding:20px 14px 28px; overflow-y:auto; position:sticky; top:72px; height:calc(100vh - 72px); }
+.al-group { margin-bottom:18px; }
+.al-group p { margin:0 0 6px; padding:0 12px; font-size:.7rem; font-weight:600; letter-spacing:1px; text-transform:uppercase; color:#98a2b3; }
+.al-side a { display:flex; align-items:center; gap:12px; padding:11px 14px; border-radius:12px; color:#344054; text-decoration:none; font-weight:500; transition:background .15s, color .15s; }
+.al-ico { width:20px; height:20px; flex:none; opacity:.85; }
+.al-side a:hover { background:#eef1f6; color:var(--navy); }
+.al-side a.active { background:var(--navy); color:#fff; font-weight:600; box-shadow:0 6px 14px rgba(20,55,93,.25); }
+.al-side a.active .al-ico { color:var(--orange); opacity:1; }
+
+.al-main { grid-area:main; min-width:0; }
+.al-loading { padding:40px; color:var(--muted); }
+.al-scrim { display:none; }
+
+.guard-state { max-width:420px; margin:12vh auto; padding:0 20px; text-align:center; color:#667085; font-family:"Outfit",sans-serif; }
+.guard-state h1 { color:#14253d; }
+.guard-state button { background:#f58b27; color:#fff; border:0; border-radius:12px; padding:10px 20px; cursor:pointer; font-weight:600; }
+
+@media (max-width:900px) {
+  .al-shell { grid-template-columns:1fr; grid-template-areas:"top" "main"; grid-template-rows:68px 1fr; }
+  .al-top { padding:0 16px; }
+  .al-top .al-burger { display:flex; }
+  .al-name, .al-tag { display:none; }
+  .al-side { position:fixed; top:68px; left:0; bottom:0; width:270px; height:auto; z-index:40; transform:translateX(-102%); transition:transform .2s; box-shadow:2px 0 18px rgba(20,55,93,.18); }
+  .al-side.open { transform:none; }
+  .al-scrim { display:block; position:fixed; inset:68px 0 0 0; background:rgba(20,37,61,.45); z-index:35; }
+}
+@media (max-width:520px) { .al-brand-name em { display:none; } .al-avatar { display:none; } }
+@media (prefers-reduced-motion:reduce) { .al-side, .al-top button { transition:none; } }
+
+.al-badge { margin-left:auto; min-width:22px; height:22px; padding:0 7px; border-radius:999px; background:#f58b27; color:#fff; font-size:.72rem; font-weight:700; display:inline-grid; place-items:center; }
+.al-side a.active .al-badge { background:#fff; color:#14375d; }

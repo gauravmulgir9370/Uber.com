@@ -1,0 +1,14 @@
+/* Extra styles on top of UserManagement.css */
+.bm-status { padding:2px 10px; border-radius:20px; font-size:.82rem; font-weight:600; }
+.bm-status.st-approved { background:#e1f0e4; color:#24663a; }
+.bm-status.st-pending { background:#fbf0d2; color:#8a6410; }
+.bm-status.st-rejected { background:#f7dcd6; color:#b8402f; }
+.bm-status.st-suspended { background:#e6e8e7; color:#505754; }
+.bm-star { color:#f58b27; }
+
+.bm-modal { width:min(560px,100%); max-height:92vh; overflow-y:auto; }
+.bm-row { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+.bm-modal textarea { padding:9px 12px; border:1px solid #e3e7ee; border-radius:6px; font:inherit; resize:vertical; }
+.bm-check { display:flex !important; align-items:center; gap:8px; font-weight:500 !important; }
+.bm-check input { width:auto; }
+@media (max-width:520px) { .bm-row { grid-template-columns:1fr; } }

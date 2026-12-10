@@ -1,0 +1,4 @@
+*, *::before, *::after { box-sizing: border-box; }
+html, body, #root { margin: 0; min-height: 100%; }
+body { font-family: "Outfit", system-ui, -apple-system, sans-serif; background: #fbf3e8; color: #14253d; -webkit-font-smoothing: antialiased; }
+button, input, select, textarea { font: inherit; }

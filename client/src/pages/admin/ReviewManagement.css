@@ -1,0 +1,18 @@
+/* Extra styles on top of UserManagement.css + ListingApproval.css */
+.rv-list { display:grid; gap:12px; margin-top:16px; }
+.rv-card { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:16px 18px; display:grid; gap:10px; }
+.rv-card.is-removed { background:#fdf5f3; }
+.rv-top { display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px 14px; align-items:baseline; }
+.rv-stars { color:var(--amber); letter-spacing:1px; }
+.rv-stars-off { color:#e3e7ee; }
+.rv-biz { margin-left:6px; }
+.rv-text { margin:0; line-height:1.5; white-space:pre-wrap; overflow-wrap:anywhere; max-width:75ch; }
+.rv-photos { display:flex; gap:8px; flex-wrap:wrap; }
+.rv-photos img { width:72px; height:72px; object-fit:cover; border-radius:6px; border:1px solid var(--line); display:block; }
+.rv-reports { background:#fbf0d2; border-radius:6px; padding:10px 12px; }
+.rv-reports ul { margin:6px 0 0; padding-left:18px; }
+.rv-removed-note { margin:0; color:var(--red); }
+.rv-actions { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+.um-page .rv-actions .rv-ok { color:#24663a; border-color:#b5d8bd; font-weight:600; }
+.rv-actions .um-modal-error { margin:0; }
+.rv-card .la-confirm { margin-top:2px; }

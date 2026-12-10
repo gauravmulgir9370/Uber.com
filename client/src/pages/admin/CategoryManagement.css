@@ -1,0 +1,26 @@
+/* Extra styles on top of UserManagement.css */
+.cm-head { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; }
+.um-page .cm-add { background:var(--teal); color:#fff; border-color:var(--teal); font-weight:600; padding:9px 16px; }
+.um-page .cm-add:hover:not(:disabled) { background:#0f2c4c; }
+
+.cm-list { margin-top:20px; display:grid; gap:10px; }
+.cm-group { background:var(--card); border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+.cm-row { display:grid; grid-template-columns:minmax(0,1fr) auto auto auto; align-items:center; gap:14px; padding:12px 16px; }
+.cm-row.is-sub { padding-left:46px; background:#fff; border-top:1px solid var(--line); }
+.cm-row.is-off .cm-name strong { color:var(--muted); text-decoration:line-through; }
+.cm-name { display:flex; align-items:center; gap:8px; min-width:0; }
+.cm-count { color:var(--muted); font-size:.88rem; white-space:nowrap; }
+.um-page .cm-expand { border:0; background:transparent; padding:2px 6px; font-size:1rem; }
+.um-page .cm-toggle { border-radius:20px; font-size:.82rem; font-weight:600; padding:3px 12px; background:#e6e8e7; color:#505754; }
+.um-page .cm-toggle.on { background:#e1f0e4; color:#24663a; border-color:#b5d8bd; }
+.cm-none { margin:0; padding:10px 46px; color:var(--muted); border-top:1px solid var(--line); background:#fff; }
+.cm-check { display:flex !important; align-items:center; gap:8px; font-weight:500 !important; }
+.cm-check input { width:auto; }
+.um-modal textarea { padding:9px 12px; border:1px solid #e3e7ee; border-radius:6px; font:inherit; resize:vertical; }
+
+@media (max-width:760px) {
+  .cm-row { grid-template-columns:1fr auto; }
+  .cm-row .cm-count { order:3; }
+  .cm-row .um-actions { grid-column:1 / -1; white-space:normal; display:flex; flex-wrap:wrap; gap:6px; }
+  .cm-row.is-sub { padding-left:30px; }
+}
